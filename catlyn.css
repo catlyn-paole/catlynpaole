@@ -52,25 +52,13 @@ background:#f8f2e6!important;
 color:#3b2d20!important;
 }
 a{
+color:#7a5a2f!important;
 transition:.2s;
+}
+
+a:hover{
+color:#c9a227!important;
 }
 body{
 background:#efe4c9!important;
-}
-
-body > center > table:nth-of-type(2),
-body > center > table:nth-of-type(1){
-box-shadow:
-0 0 0 1px rgba(120,90,40,.15),
-0 4px 12px rgba(0,0,0,.08);
-}
-body{
-background-image:
-repeating-linear-gradient(
-0deg,
-rgba(90,70,40,.015) 0px,
-rgba(90,70,40,.015) 1px,
-transparent 1px,
-transparent 4px
-)!important;
 }
