@@ -62,3 +62,21 @@ color:#c9a227!important;
 body{
 background:#efe4c9!important;
 }
+body > center > div a,
+body > center > table:nth-of-type(2) a{
+color:#7a5a2f!important;
+}
+
+body > center > div a:hover,
+body > center > table:nth-of-type(2) a:hover{
+color:#c9a227!important;
+text-shadow:0 0 6px rgba(201,162,39,.35);
+}
+.com3 a{
+color:#7a5a2f!important;
+}
+
+.com3 a:hover{
+color:#c9a227!important;
+text-shadow:0 0 6px rgba(201,162,39,.35);
+}
